@@ -2,7 +2,7 @@
 #EXTINF:-1 tvg-id="156" tvg-name="Star Gold HD" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Star_Gold_HD.png" group-title="Movies", Star Gold HD
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=0a5c230226cb5c62ae7b016e498aae4a:3e43b2df9d296c5fde95a96487f8ccc7,2e6f7761b423580ea0b339b6b09c05be:c9d0380d6fea08c8f307b5521aee3620
+#KODIPROP:inputstream.adaptive.license_key=0a5c230226cb5c62ae7b016e498aae4a:3e43b2df9d296c5fde95a96487f8ccc7
 
 #EXTHTTP:{"cookie":"__hdnea__=st=1797564543~exp=1797650943~acl=/*~hmac=8460234f9bcfda5c50f480c6869405e1fa009b0c35b21fa72ecce771bb494401"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/Star_Gold_HD_MOB/WDVLive/index.mpd
