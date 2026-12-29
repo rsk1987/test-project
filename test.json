@@ -215,7 +215,7 @@
       "sports-m3u": {
         "name": "Sports Server",
         "type": "json",
-        "url": "https://allrounder3-0.pages.dev/api/sports.json"
+        "url": "https://brswerplayer.pages.dev/api/starxsony.json"
       },
       "sports-json": {
         "name": "Sports Backup",
