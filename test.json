@@ -1,8 +1,6 @@
-
 [
   {
     "Emoji": "⚽ 🏆 🏏",
-
     "match-1": {
       "title": "⚽ 🏆 FIFA WORLD CUP 2026 🏆⚽",
       "disabled": "",
@@ -15,9 +13,8 @@
         "tnt1",
         "tnt2",
         "tnt3"
-        ]
+      ]
     },
-
     "match-2": {
       "title": "🏆 ALL Channels 🏏",
       "disabled": "",
@@ -27,205 +24,199 @@
       ],
       "channelRefs": []
     },
-
     "allchannels": [
-        {
-          "name": "DD Sports 2.0",
-          "channel_id": "dd sports",
-          "disabled": "",
-          "logo": "https://yt3.googleusercontent.com/aNhhaO0tmH7mc-6BBDPe7AyiREHEVBEeEPigNxENCZsEnIGAPpNEoPm_zFhyHJZ3Y8KJn27dDE0=s900-c-k-c0x00ffffff-no-rj",
-          "url": "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b17adfe543354fdd8d189b110617cddd/index.m3u8",
-          "group": "Sports",
-          "language": "Hindi",
-          "cookie": ""
-        },
-        {
-          "name": "Star Sports 2 HD",
-          "channel_id": "ss2hd",
-          "disabled": "",
-          "isShort": "",
-          "logo": "https://s3.aynaott.com/storage/183b8360c1da698e8c87bc60708e252b",
-          "url": "http://stvlive.net:8080/starsports2/index.m3u8",
-          "group": "Sports",
-          "language": "English",
-          "cookie": ""
-        },         
-        {
-          "name": "Criclife",
-          "channel_id": "criclife",
-          "disabled": "",
-          "logo": "https://mena-img-cdn-lb.aws.playco.com/474w/criclife/CRICLIVE1Y2021M/CRICLIVE1Y2021M-474x677-PST.jpg",
-          "url": "https://cors-proxy.cooks.fyi/https://ev-fast-mpd.starzplayarabia.com/live/eds/CricLife1/DASH/CricLife1.mpd",
-          "group": "Sports",
-          "language": "English",
-          "cookie": "",
-          "clearkey": {
-            "keyId": "1e23e51b09a67b83813c17049870bcd4",
-            "key":   "c3d6288e378b0dc55320fd0e6fd2e55f"
-          }
-        },
-        {
-          "name": "CriclifeMax",
-          "disabled": "",
-          "logo": "https://www.ooredoo.qa/web/wp-content/uploads/2023/08/10-CricLife1-Logo_02_Web-site-logo-150x120pxl_.png",
-          "url": "https://cors-proxy.cooks.fyi/https://ev-fast-mpd.starzplayarabia.com/live/eds/CricLifeMax/DASH/CricLifeMax.mpd",
-          "group": "Sports",
-          "language": "English",
-          "cookie": "",
-          "clearkey": {
-            "keyId": "ad59b720bd4b44d063686212b99484b5",
-            "key":   "e1744990edf98acc729c0773a3766583"
-          }
-        },        
-        {
-          "name": "Criclife Women",
-          "disabled": "",
-          "logo": "https://mena-img-cdn-lb.aws.playco.com/474w/criclife/CRICLIFEWY2023M/CRICLIFEWY2023M-474x677-PST.jpg",
-          "url": "https://neacdnpop3-edge02.aws.playco.com/live/eds/CricLife_Women_27112025/DASH/CricLife_Women_27112025.mpd",
-          "group": "Sports",
-          "language": "English",
-          "cookie": "",
-          "clearkey": {
-            "keyId": "9dc5ddd99e3c723bf109a504da715dac",
-            "key":   "d39d55e9ba386a86641ca9668abf2b0d"
-          }
-        },        
-        {
-          "name": "Cricbuzz",
-          "disabled": "",
-          "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfXfeIFjUtQVR-carrKrZLuRe0kzCEk4Y8dw&s",
-          "url": "https://cors-proxy.cooks.fyi/https://ev-fast-mpd.starzplayarabia.com/live/eds/CricLife2/DASH/CricLife2.mpd",
-          "group": "Sports",
-          "language": "English",
-          "cookie": "",
-          "clearkey": {
-            "keyId": "48bef83b4c6a3c5189b01b0126210da4",
-            "key":   "bd085230b7b09e50954fe0af111a8a9f"
-          }
-        },
-        {
-          "name": "Cricbuzz2",
-          "disabled": "",
-          "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfXfeIFjUtQVR-carrKrZLuRe0kzCEk4Y8dw&s",
-          "url": "https://cors-proxy.cooks.fyi/https://ev-fast-mpd.starzplayarabia.com/live/eds/Criclife_3/DASH/Criclife_3.mpd",
-          "group": "Sports",
-          "language": "English",
-          "cookie": "",
-          "clearkey": {
-            "keyId": "4e8b5ddac5332a4e66c002b4c0f22322",
-            "key":   "d06de29b0eacb81ac6e3f325849047e8"
-          }
-},
-
-{
-  "name": "Willow Sports",
-  "channel_id": "willowsports",
-  "disabled": "",
-  "logo": "https://bobgoldpr.com/wp-content/uploads/2024/10/Willow-Sports-Stacked-Logo-White-e1728946503266.png",
-  "url": [
-      "https://otte.cacheaiv-cdn.net/bom-nitro/live/clients/dash/enc/tll6uwepxa/out/v1/a7f67cbb33df46539312956427343886/cenc.mpd",
-      "https://amg01269-amg01269c1-sportstribal-emea-5204.playouts.now.amagi.tv/playlist/amg01269-willowtvfast-willowplus-sportstribalemea/playlist.m3u8",
-         ],
-  "group": "Sports",
-  "language": "English",
-  "clearkey": {
-            "keyId": "290e09c837da78d5cd961978d390515c",
-            "key": "b748836c71e6a4ca68ef5b5652db6247"
-          }
-},        
-        
-{
-          "name": "Willow Cricket",
-          "disabled": "",
-          "isShort": true,
-          "logo": "https://aimages.willow.tv/wlo_logo_200_200.jpg",
-          "url": "https://slivstream.malishsarkar.workers.dev/crichd/WillowHD.m3u8",
-          "group": "Sports",
-          "language": "English"
-        },
-         {
-          "name": "TNT Sports1",
-          "channel_id": "tnt1",
-          "disabled": "",
-          "logo": "https://i.ibb.co/ZjTnK0b/TNT-SPORTS.png",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
-          "group": "Sports",
-          "language": "English",
-          "clearkey": {
-            "keyId": "69a5aa835a061ce64a630d1046727e40",
-            "key":   "d02feac8a999bd06bf4059bf33411749"
-          },
-        },
-        {
-          "name": "TNT Sports2",
-          "channel_id": "tnt2",
-          "disabled": "",
-          "logo": "https://i.ibb.co/ZjTnK0b/TNT-SPORTS.png",
-          "url": ["https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd",
-          "https://tmaxapp.site/8wirwjs76erftg/tntsports2.m3u8",],
-          "group": "Sports",
-          "language": "English",
-          "clearkey": {
-            "keyId": "f3df7843080ae743bf865dc5fdf64c68",
-            "key":   "567c863bc12eb74788ea74888c042e1b"
-          },
-        }, 
-        {
-          "name": "TNT Sports3",
-          "channel_id": "tnt3",
-          "disabled": "",
-          "logo": "https://i.ibb.co/ZjTnK0b/TNT-SPORTS.png",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd",
-          "group": "Sports",
-          "language": "English",
-          "clearkey": {
-            "keyId": "cc91508324ce9dcaf425a43d58f1d9d4",
-            "key":   "643e5474d9edd87c7d9091c8c97994ca"
-          },
-        }, 
-        
-         {
-          "name": "TNT Sports4",
-          "channel_id": "tnt4",
-          "disabled": "",
-          "logo": "https://i.ibb.co/ZjTnK0b/TNT-SPORTS.png",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd",
-          "group": "Sports",
-          "language": "English",
-          "clearkey": {
-            "keyId": "fa34fa8c90336dd528c7a23871cad1fe",
-            "key":   "552a78d1aeb74f1650d68255c5749408"
-          },
-        },  
-        {
-          "name": "Star Sports Khel",
-          "disabled": "",
-          "isShort": "",
-          "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0GFP5MnOeVaON5NM0XAS8b3wfT-RGz2oVsg&s",
-          "url": "http://103.140.254.2:3500/live/1998.m3u8",
-          "group": "Sports",
-          "language": "Hindi"
-        }, 
-        
-        {
-          "name": "PK Sports",
-          "disabled": "",
-          "isShort": "",
-          "logo": "https://i.ibb.co/8J9CXrk/PK-SPORTS.jpg",
-          "url": "https://live20.bozztv.com/akamaissh101/ssh101/pksportshd/playlist.m3u8",
-          "group": "Sports",
-          "language": "English"
-        }   
-      ],
- 
-
+      {
+        "name": "DD Sports 2.0",
+        "channel_id": "dd sports",
+        "disabled": "",
+        "logo": "https://yt3.googleusercontent.com/aNhhaO0tmH7mc-6BBDPe7AyiREHEVBEeEPigNxENCZsEnIGAPpNEoPm_zFhyHJZ3Y8KJn27dDE0=s900-c-k-c0x00ffffff-no-rj",
+        "url": "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b17adfe543354fdd8d189b110617cddd/index.m3u8",
+        "group": "Sports",
+        "language": "Hindi",
+        "cookie": ""
+      },
+      {
+        "name": "Star Sports 2 HD",
+        "channel_id": "ss2hd",
+        "disabled": "",
+        "isShort": "",
+        "logo": "https://s3.aynaott.com/storage/183b8360c1da698e8c87bc60708e252b",
+        "url": "http://stvlive.net:8080/starsports2/index.m3u8",
+        "group": "Sports",
+        "language": "English",
+        "cookie": ""
+      },
+      {
+        "name": "Criclife",
+        "channel_id": "criclife",
+        "disabled": "",
+        "logo": "https://mena-img-cdn-lb.aws.playco.com/474w/criclife/CRICLIVE1Y2021M/CRICLIVE1Y2021M-474x677-PST.jpg",
+        "url": "https://cors-proxy.cooks.fyi/https://ev-fast-mpd.starzplayarabia.com/live/eds/CricLife1/DASH/CricLife1.mpd",
+        "group": "Sports",
+        "language": "English",
+        "cookie": "",
+        "clearkey": {
+          "keyId": "1e23e51b09a67b83813c17049870bcd4",
+          "key": "c3d6288e378b0dc55320fd0e6fd2e55f"
+        }
+      },
+      {
+        "name": "CriclifeMax",
+        "disabled": "",
+        "logo": "https://www.ooredoo.qa/web/wp-content/uploads/2023/08/10-CricLife1-Logo_02_Web-site-logo-150x120pxl_.png",
+        "url": "https://cors-proxy.cooks.fyi/https://ev-fast-mpd.starzplayarabia.com/live/eds/CricLifeMax/DASH/CricLifeMax.mpd",
+        "group": "Sports",
+        "language": "English",
+        "cookie": "",
+        "clearkey": {
+          "keyId": "ad59b720bd4b44d063686212b99484b5",
+          "key": "e1744990edf98acc729c0773a3766583"
+        }
+      },
+      {
+        "name": "Criclife Women",
+        "disabled": "",
+        "logo": "https://mena-img-cdn-lb.aws.playco.com/474w/criclife/CRICLIFEWY2023M/CRICLIFEWY2023M-474x677-PST.jpg",
+        "url": "https://neacdnpop3-edge02.aws.playco.com/live/eds/CricLife_Women_27112025/DASH/CricLife_Women_27112025.mpd",
+        "group": "Sports",
+        "language": "English",
+        "cookie": "",
+        "clearkey": {
+          "keyId": "9dc5ddd99e3c723bf109a504da715dac",
+          "key": "d39d55e9ba386a86641ca9668abf2b0d"
+        }
+      },
+      {
+        "name": "Cricbuzz",
+        "disabled": "",
+        "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfXfeIFjUtQVR-carrKrZLuRe0kzCEk4Y8dw&s",
+        "url": "https://cors-proxy.cooks.fyi/https://ev-fast-mpd.starzplayarabia.com/live/eds/CricLife2/DASH/CricLife2.mpd",
+        "group": "Sports",
+        "language": "English",
+        "cookie": "",
+        "clearkey": {
+          "keyId": "48bef83b4c6a3c5189b01b0126210da4",
+          "key": "bd085230b7b09e50954fe0af111a8a9f"
+        }
+      },
+      {
+        "name": "Cricbuzz2",
+        "disabled": "",
+        "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfXfeIFjUtQVR-carrKrZLuRe0kzCEk4Y8dw&s",
+        "url": "https://cors-proxy.cooks.fyi/https://ev-fast-mpd.starzplayarabia.com/live/eds/Criclife_3/DASH/Criclife_3.mpd",
+        "group": "Sports",
+        "language": "English",
+        "cookie": "",
+        "clearkey": {
+          "keyId": "4e8b5ddac5332a4e66c002b4c0f22322",
+          "key": "d06de29b0eacb81ac6e3f325849047e8"
+        }
+      },
+      {
+        "name": "Willow Sports",
+        "channel_id": "willowsports",
+        "disabled": "",
+        "logo": "https://bobgoldpr.com/wp-content/uploads/2024/10/Willow-Sports-Stacked-Logo-White-e1728946503266.png",
+        "url": [
+          "https://otte.cacheaiv-cdn.net/bom-nitro/live/clients/dash/enc/tll6uwepxa/out/v1/a7f67cbb33df46539312956427343886/cenc.mpd",
+          "https://amg01269-amg01269c1-sportstribal-emea-5204.playouts.now.amagi.tv/playlist/amg01269-willowtvfast-willowplus-sportstribalemea/playlist.m3u8"
+        ],
+        "group": "Sports",
+        "language": "English",
+        "clearkey": {
+          "keyId": "290e09c837da78d5cd961978d390515c",
+          "key": "b748836c71e6a4ca68ef5b5652db6247"
+        }
+      },
+      {
+        "name": "Willow Cricket",
+        "disabled": "",
+        "isShort": true,
+        "logo": "https://aimages.willow.tv/wlo_logo_200_200.jpg",
+        "url": "https://slivstream.malishsarkar.workers.dev/crichd/WillowHD.m3u8",
+        "group": "Sports",
+        "language": "English"
+      },
+      {
+        "name": "TNT Sports1",
+        "channel_id": "tnt1",
+        "disabled": "",
+        "logo": "https://i.ibb.co/ZjTnK0b/TNT-SPORTS.png",
+        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
+        "group": "Sports",
+        "language": "English",
+        "clearkey": {
+          "keyId": "69a5aa835a061ce64a630d1046727e40",
+          "key": "d02feac8a999bd06bf4059bf33411749"
+        }
+      },
+      {
+        "name": "TNT Sports2",
+        "channel_id": "tnt2",
+        "disabled": "",
+        "logo": "https://i.ibb.co/ZjTnK0b/TNT-SPORTS.png",
+        "url": [
+          "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd",
+          "https://tmaxapp.site/8wirwjs76erftg/tntsports2.m3u8"
+        ],
+        "group": "Sports",
+        "language": "English",
+        "clearkey": {
+          "keyId": "f3df7843080ae743bf865dc5fdf64c68",
+          "key": "567c863bc12eb74788ea74888c042e1b"
+        }
+      },
+      {
+        "name": "TNT Sports3",
+        "channel_id": "tnt3",
+        "disabled": "",
+        "logo": "https://i.ibb.co/ZjTnK0b/TNT-SPORTS.png",
+        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd",
+        "group": "Sports",
+        "language": "English",
+        "clearkey": {
+          "keyId": "cc91508324ce9dcaf425a43d58f1d9d4",
+          "key": "643e5474d9edd87c7d9091c8c97994ca"
+        }
+      },
+      {
+        "name": "TNT Sports4",
+        "channel_id": "tnt4",
+        "disabled": "",
+        "logo": "https://i.ibb.co/ZjTnK0b/TNT-SPORTS.png",
+        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd",
+        "group": "Sports",
+        "language": "English",
+        "clearkey": {
+          "keyId": "fa34fa8c90336dd528c7a23871cad1fe",
+          "key": "552a78d1aeb74f1650d68255c5749408"
+        }
+      },
+      {
+        "name": "Star Sports Khel",
+        "disabled": "",
+        "isShort": "",
+        "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0GFP5MnOeVaON5NM0XAS8b3wfT-RGz2oVsg&s",
+        "url": "http://103.140.254.2:3500/live/1998.m3u8",
+        "group": "Sports",
+        "language": "Hindi"
+      },
+      {
+        "name": "PK Sports",
+        "disabled": "",
+        "isShort": "",
+        "logo": "https://i.ibb.co/8J9CXrk/PK-SPORTS.jpg",
+        "url": "https://live20.bozztv.com/akamaissh101/ssh101/pksportshd/playlist.m3u8",
+        "group": "Sports",
+        "language": "English"
+      }
+    ],
     "OtherSources": {
       "sports-m3u": {
         "name": "Sports Server",
         "type": "json",
         "url": "https://allrounder3-0.pages.dev/api/sports.json"
       },
-
       "sports-json": {
         "name": "Sports Backup",
         "type": "json",
